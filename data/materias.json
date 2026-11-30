@@ -1,0 +1,997 @@
+[
+  {
+    "nome": "Informática",
+    "classe": "informatica",
+    "icone": "fa-solid fa-code",
+    "professores": "Carlos Wilton e Kleber José",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Conteúdo da disciplina",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": "[PENDENTE]"
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Conteúdo da disciplina",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": "[PENDENTE]"
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Conteúdo da disciplina",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": "[PENDENTE]"
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Conteúdo da disciplina",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": "[PENDENTE]"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Matemática",
+    "classe": "matematica",
+    "icone": "fa-solid fa-calculator",
+    "professores": "Romeul",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Contagens e técnicas de contagem",
+                "Binômio de Newton",
+                "Noções de probabilidade",
+                "Cálculo de probabilidades"
+              ]
+            },
+            {
+              "pergunta": "Contagem e técnicas de contagem",
+              "resposta": "A contagem permite descobrir quantas possibilidades existem sem listar todas. Foram estudados o Princípio Fundamental da Contagem, fatorial, permutação, arranjo e combinação."
+            },
+            {
+              "pergunta": "Binômio de Newton",
+              "resposta": "Fórmula utilizada para desenvolver potências de uma soma de dois termos. Foram abordados coeficientes binomiais, Triângulo de Pascal e expoentes."
+            },
+            {
+              "pergunta": "Noções e cálculo de probabilidade",
+              "resposta": "Estudo da chance de um acontecimento ocorrer, incluindo experimento aleatório, espaço amostral, evento certo e evento impossível. Quando os resultados têm a mesma chance, calcula-se a probabilidade pela razão entre resultados favoráveis e resultados possíveis."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Consegui compreender as teorias e os cálculos com apoio da didática, das explicações e dos exemplos apresentados em sala. Também realizei as atividades solicitadas. Avalio que poderia ter alcançado um desempenho melhor nas avaliações."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A probabilidade é relevante em situações que envolvem estimativas e cálculos mentais. Os exemplos de possibilidades para montar sanduíches e combinar peças de roupas ajudaram a compreender os conceitos."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Apresentação em grupo sobre comidas típicas africanas.",
+                "Atividade no caderno sobre probabilidades — 03/02/2026.",
+                "Mapa mental sobre princípios fundamentais de contagem.",
+                "Atividade no caderno sobre probabilidade — 10/02/2026.",
+                "Atividade no caderno sobre cifra de César."
+              ]
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Introdução à Estatística",
+                "Medidas Estatísticas",
+                "Interpretação dos Dados",
+                "Planejamento de Pesquisa"
+              ]
+            },
+            {
+              "pergunta": "Introdução à Estatística",
+              "resposta": "Área da Matemática que coleta, organiza, analisa e interpreta dados. Abrange população, amostra, variáveis estatísticas e coleta de informações."
+            },
+            {
+              "pergunta": "Medidas Estatísticas",
+              "resposta": "Média aritmética, mediana, moda e amplitude, utilizadas para resumir e compreender conjuntos de dados."
+            },
+            {
+              "pergunta": "Interpretação dos Dados",
+              "resposta": "Análise de informações em tabelas, gráficos e pesquisas, identificando tendências, comparando resultados e elaborando conclusões."
+            },
+            {
+              "pergunta": "Planejamento de Pesquisa",
+              "resposta": "Organização das etapas de uma pesquisa: definir objetivo, população e amostra; elaborar perguntas; coletar, organizar e analisar dados."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Compreendi as explicações do professor e realizei as atividades propostas. Meu desempenho nas avaliações não foi como esperava, pois tive dificuldade em demonstrar tudo o que havia aprendido. Reconheço a necessidade de reforçar os estudos e praticar mais."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A Estatística desenvolve o raciocínio lógico e a interpretação de informações. Pode ser aplicada em pesquisas eleitorais, notícias, resultados escolares, pesquisas científicas e análises de dados. Na prática, também se relaciona à organização e análise de dados, à programação, à Engenharia e à Economia."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Amostra tecnológica BIOPREV, realizada em grupo, sobre reutilização de resíduos para fins de prevenção de doenças.",
+                "Apresentação em grupo com o tema IA sustentável."
+              ]
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Introdução à Geometria Analítica e estudo do ponto",
+                "Estudo da reta",
+                "Estudo das cônicas",
+                "Introdução à programação"
+              ]
+            },
+            {
+              "pergunta": "Geometria Analítica e estudo do ponto",
+              "resposta": "Relaciona álgebra e geometria por meio do plano cartesiano. Foram estudadas coordenadas x e y, distância entre dois pontos e ponto médio de um segmento."
+            },
+            {
+              "pergunta": "Estudo da reta",
+              "resposta": "Estudo das equações e propriedades da reta no plano cartesiano, incluindo coeficientes angular e linear e a classificação de retas paralelas, concorrentes ou perpendiculares."
+            },
+            {
+              "pergunta": "Estudo das cônicas",
+              "resposta": "Estudo da circunferência, parábola, elipse e hipérbole, suas características e equações."
+            },
+            {
+              "pergunta": "Introdução à programação",
+              "resposta": "Criação de instruções para que um computador execute tarefas. Foram citados algoritmos, variáveis, tipos de dados, operadores e estruturas condicionais e de repetição."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Enfrentei dificuldades para memorizar fórmulas e compreender as regras dos cálculos. Com a prática e as explicações do professor, compreendi melhor os conteúdos e realizei as atividades, embora reconheça que poderia ter me dedicado mais."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "Tive facilidade com a lógica de programação, em parte pela relação com o itinerário de Informática, principalmente na elaboração de fluxogramas. Procurei acompanhar as explicações e praticar para melhorar a compreensão."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Site Jogos Estudantis SESI: desenvolvido para auxiliar alunos e docentes nos JES SESI SENAI, organizar a ordem e gerar chaveamentos automáticos. Inclui espaço para avisos, publicação de fotos com moderação do administrador, placar ao vivo e caracterização dos JES 2026.",
+                "Mapa mental sobre lógica de programação."
+              ]
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Equações e sistemas lineares",
+                "Matrizes",
+                "Multiplicação de matrizes e determinantes",
+                "Análise de sistemas lineares"
+              ]
+            },
+            {
+              "pergunta": "Equações e sistemas lineares",
+              "resposta": "Equações lineares possuem incógnitas de expoente 1. Sistemas lineares reúnem duas ou mais equações e permitem encontrar valores que satisfaçam todas elas."
+            },
+            {
+              "pergunta": "Matrizes",
+              "resposta": "Tabelas organizadas em linhas e colunas. Foram estudados elementos, dimensões, tipos, adição, subtração e multiplicação por um número."
+            },
+            {
+              "pergunta": "Multiplicação de matrizes e determinantes",
+              "resposta": "A multiplicação combina informações numéricas segundo regras específicas. Determinantes são valores calculados a partir de matrizes quadradas."
+            },
+            {
+              "pergunta": "Análise de sistemas lineares",
+              "resposta": "Estudo da existência de solução única, infinitas soluções ou nenhuma solução, por métodos de resolução e determinantes, incluindo a regra de Cramer quando aplicável."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "O período foi corrido devido às demandas de FACS, portfólios e Informática. Estou revisando os conteúdos e realizei as atividades propostas para melhorar minha compreensão e meu desempenho. A expectativa registrada no material é alcançar a média necessária ou recuperar pontos nas reavaliações, se necessário."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "Os sistemas lineares ajudam a encontrar valores desconhecidos a partir de diferentes equações. Os conteúdos também podem ser aplicados no controle de gastos, comparação de preços, organização de dados e em áreas como Informática, Engenharia, Física e Economia."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Mapa mental sobre matrizes — 10/09/2026.",
+                "Atividade realizada no caderno — 17/09/2026."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Linguagens",
+    "classe": "linguagens",
+    "icone": "fa-solid fa-book-open",
+    "professores": "Islane e Milena",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "A vida por meio das telas",
+                "Comunicação em tempos de guerra",
+                "Vozes periféricas",
+                "A humanidade e o meio ambiente: uma relação desafiadora"
+              ]
+            },
+            {
+              "pergunta": "A vida por meio das telas",
+              "resposta": "A tecnologia e as redes sociais transformaram a comunicação, os estudos e as relações. Também podem favorecer notícias falsas, exposição excessiva e dependência digital."
+            },
+            {
+              "pergunta": "Comunicação em tempos de guerra",
+              "resposta": "A comunicação influencia a divulgação de informações e a formação de opiniões. Propaganda, censura e manipulação de notícias tornam importante verificar a confiabilidade das fontes."
+            },
+            {
+              "pergunta": "Vozes periféricas",
+              "resposta": "Manifestações culturais, artísticas e literárias de grupos que enfrentam exclusão, contribuindo para visibilidade, combate a preconceitos e valorização da diversidade."
+            },
+            {
+              "pergunta": "Humanidade e meio ambiente",
+              "resposta": "Estudo do uso dos recursos naturais e dos impactos das atividades humanas, como poluição, desmatamento e mudanças climáticas."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Apesar de não apresentar muitas dificuldades na área, precisei me adaptar à rotina do 3º ano e ao aumento das demandas. Consegui acompanhar os conteúdos, mas reconheço que preciso aprimorar a escrita de redações e a leitura em inglês."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "O pensamento crítico ajuda a verificar a veracidade das notícias antes de compartilhá-las e a utilizar a tecnologia conscientemente. O estudo das vozes periféricas valoriza diferentes culturas e combate preconceitos; os conteúdos ambientais reforçam hábitos sustentáveis."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade de Inglês — página 51, capítulo 2."
+              ]
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Feminino: múltiplas abordagens",
+                "Rotas de liberdade: heranças africanas",
+                "Brasil: terra indígena",
+                "Conectando diferenças"
+              ]
+            },
+            {
+              "pergunta": "Feminino",
+              "resposta": "Estudo do papel das mulheres, conquistas históricas, igualdade de direitos, representatividade e desigualdade de gênero."
+            },
+            {
+              "pergunta": "Heranças africanas",
+              "resposta": "Presença das culturas africanas na música, dança, culinária, religião, língua e outras manifestações brasileiras; resistência à escravidão e luta por liberdade e reconhecimento."
+            },
+            {
+              "pergunta": "Brasil: terra indígena",
+              "resposta": "Importância dos povos indígenas na formação histórica e cultural do Brasil, seus conhecimentos, tradições, direitos e lutas pela preservação dos territórios e do meio ambiente."
+            },
+            {
+              "pergunta": "Conectando diferenças",
+              "resposta": "Valorização da diversidade cultural, étnica e social, combate aos preconceitos, inclusão, diálogo e empatia."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Consegui acompanhar as aulas e compreender os assuntos, mesmo com a adaptação à rotina do 3º ano e às demandas do itinerário de Informática. Identifico a necessidade de aprimorar a produção de redações e a leitura em inglês."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A valorização da diversidade cultural pode ser aplicada pelo respeito às diferenças, combate ao preconceito e reconhecimento das contribuições das mulheres, dos povos africanos e indígenas."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade — páginas 93 e 94, módulo 10, capítulo 4.",
+                "Atividade — páginas 95 e 96, módulo 11, capítulo 4."
+              ]
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Teatro: expressividade e representação",
+                "Tradições populares e suas expressões artísticas",
+                "A expressividade na sétima arte",
+                "O mundo dos festivais"
+              ]
+            },
+            {
+              "pergunta": "Teatro",
+              "resposta": "Forma de expressão artística que utiliza gestos, movimentos, falas e emoções para representar histórias e transmitir mensagens."
+            },
+            {
+              "pergunta": "Tradições populares",
+              "resposta": "Costumes e manifestações culturais transmitidos entre gerações, como festas, danças, músicas, lendas e artesanatos."
+            },
+            {
+              "pergunta": "Cinema",
+              "resposta": "A sétima arte combina imagens, sons, atuação, iluminação e enquadramentos para contar histórias e abordar questões sociais, históricas e culturais."
+            },
+            {
+              "pergunta": "Festivais",
+              "resposta": "Eventos que promovem manifestações artísticas e culturais, incentivam a criatividade, valorizam artistas e tradições e proporcionam troca de experiências."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Meu desempenho permaneceu semelhante ao dos bimestres anteriores, mas não consegui me dedicar tanto quanto gostaria devido ao volume de demandas, especialmente o site do itinerário de Informática, provas e reavaliações. Reconheço que poderia ter realizado mais atividades e me organizado melhor."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "O teatro desenvolve comunicação e expressão corporal; as tradições populares preservam cultura e identidade; o cinema permite refletir sobre questões sociais e humanas; e os festivais valorizam artistas e manifestações culturais."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Site dos Jogos Estudantis SESI/SENAI, com organização de ordem, chaveamentos automáticos, avisos, publicações de fotos moderadas pelo administrador, placar ao vivo e caracterização dos JES 2026."
+              ]
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Reflexões sobre o “eu”",
+                "Alteridade: entre “o outro” e “eu”",
+                "Eu e o meio: sustentabilidade e consumo",
+                "O eu e a natureza: relações sustentáveis"
+              ]
+            },
+            {
+              "pergunta": "Reflexões sobre o eu",
+              "resposta": "Compreensão da própria identidade, sentimentos, valores e características individuais, contribuindo para o autoconhecimento e a autonomia."
+            },
+            {
+              "pergunta": "Alteridade",
+              "resposta": "Capacidade de reconhecer e respeitar diferenças, com empatia, diálogo e convivência respeitosa."
+            },
+            {
+              "pergunta": "Sustentabilidade e consumo",
+              "resposta": "Estudo das escolhas de consumo e seus impactos ambientais, incluindo consumo consciente, redução do desperdício e reutilização."
+            },
+            {
+              "pergunta": "Relações sustentáveis",
+              "resposta": "Importância de preservar ecossistemas e utilizar recursos naturais responsavelmente, economizando água e energia e evitando a poluição."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "O 4º bimestre é um período corrido devido às demandas do FACS, portfólios, atividades e avaliações. Procuro melhorar nos conteúdos em que tenho mais dificuldades e me dedicar aos estudos, também visando à preparação para concursos e vestibulares."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "O autoconhecimento ajuda a compreender atitudes e escolhas, enquanto a alteridade ensina a respeitar opiniões e experiências. O consumo consciente, a economia de água e a redução do desperdício contribuem para a preservação ambiental."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade “Quem eu era anos atrás?”.",
+                "Atividade realizada no caderno — 22/10/2026."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Ciências Humanas",
+    "classe": "humanas",
+    "icone": "fa-solid fa-earth-americas",
+    "professores": "Paulo Nobre e Wilson",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Desafios frente ao mercado de trabalho",
+                "Os jovens e o mundo do trabalho",
+                "Tecnologia, gênero e mercado de trabalho",
+                "Sociedade, gênero e trabalho"
+              ]
+            },
+            {
+              "pergunta": "Mercado de trabalho",
+              "resposta": "Desafios como competitividade, qualificação profissional e desenvolvimento de habilidades técnicas e socioemocionais."
+            },
+            {
+              "pergunta": "Jovens e trabalho",
+              "resposta": "Dificuldades de ingresso no mercado, especialmente pela falta de experiência; formação acadêmica e cursos profissionalizantes contribuem para a preparação."
+            },
+            {
+              "pergunta": "Tecnologia, gênero e trabalho",
+              "resposta": "A tecnologia transforma profissões, automatiza tarefas e cria oportunidades. É importante garantir igualdade de acesso à formação tecnológica e às áreas profissionais."
+            },
+            {
+              "pergunta": "Sociedade, gênero e trabalho",
+              "resposta": "Desigualdade salarial, divisão de tarefas e preconceito; importância da igualdade de direitos e do combate à discriminação."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Precisei me adaptar à rotina, às novas demandas e às atividades do itinerário. Mesmo diante dos desafios, realizei as atividades propostas e alcancei bons resultados nas avaliações."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "O estudo da desigualdade de gênero permite compreender barreiras enfrentadas por mulheres e valorizar igualdade de oportunidades. A formação e a qualificação profissional também são importantes para ampliar possibilidades dos jovens."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade revisional para avaliação AV1 — 19/02/2026.",
+                "Atividade de Ciências Humanas realizada no caderno — 19/02/2026."
+              ]
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Violência e política no século XXI",
+                "Economia e meio ambiente: conflitos, crise e alternativas",
+                "Tecnologia, riqueza, desigualdade e conflitos",
+                "Conhecimento para empreender, solucionar problemas e cuidar do planeta"
+              ]
+            },
+            {
+              "pergunta": "Violência e política",
+              "resposta": "Relações com conflitos sociais, desigualdade e disputas por poder; reflexão sobre direitos humanos, cidadania e participação política."
+            },
+            {
+              "pergunta": "Economia e meio ambiente",
+              "resposta": "A exploração excessiva dos recursos naturais pode causar poluição, desmatamento e mudanças climáticas; são necessárias alternativas sustentáveis."
+            },
+            {
+              "pergunta": "Tecnologia, riqueza e desigualdade",
+              "resposta": "A tecnologia contribui para o desenvolvimento econômico, mas seus benefícios não são distribuídos igualmente. O acesso desigual à tecnologia e à educação pode ampliar diferenças."
+            },
+            {
+              "pergunta": "Conhecimento e empreendedorismo",
+              "resposta": "O conhecimento permite desenvolver ideias, solucionar problemas cotidianos e empreender responsavelmente, com inovação, planejamento e sustentabilidade."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Embora não tenha dificuldades com os conteúdos, precisei de tempo para me adaptar às demandas e atividades do itinerário. Consegui cumprir as atividades propostas e obter bons resultados nas avaliações."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A sustentabilidade pode ser aplicada por meio da redução do desperdício, reciclagem e uso consciente dos recursos naturais. A tecnologia e o conhecimento também podem contribuir para soluções de problemas sociais e ambientais."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Resumo do capítulo 3.",
+                "Atividade do módulo 10, capítulo 2, página 40."
+              ]
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Liberdade, igualdade e sustentabilidade",
+                "Direitos, economia e cultura em tempos de ditadura",
+                "Brasil pós-ditadura civil-militar",
+                "Política, educação e direitos"
+              ]
+            },
+            {
+              "pergunta": "Liberdade, igualdade e sustentabilidade",
+              "resposta": "Liberdade e igualdade são direitos fundamentais. A sustentabilidade busca equilibrar desenvolvimento econômico, bem-estar social e preservação ambiental."
+            },
+            {
+              "pergunta": "Ditadura civil-militar",
+              "resposta": "Período marcado por restrições às liberdades individuais, à participação política e à expressão, além de mudanças econômicas e culturais, censura e repressão."
+            },
+            {
+              "pergunta": "Brasil pós-ditadura",
+              "resposta": "A redemocratização ampliou a participação política e a garantia de direitos. A Constituição Federal de 1988 foi marco da consolidação da democracia."
+            },
+            {
+              "pergunta": "Política, educação e direitos",
+              "resposta": "Política e educação contribuem para a formação de cidadãos conscientes de direitos e deveres; o acesso à educação pode reduzir desigualdades e fortalecer a participação democrática."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Não apresentei dificuldades na compreensão dos conteúdos. Realizei as atividades propostas, fui bem nas avaliações e acompanhei os assuntos ao longo do bimestre."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "Liberdade e igualdade de direitos são princípios fundamentais para a democracia. No cotidiano, podem ser aplicados respeitando opiniões e diferenças, combatendo a discriminação e reconhecendo direitos e deveres. Estudar a ditadura e a redemocratização permite valorizar a liberdade de expressão e a participação política."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Site dos Jogos Estudantis SESI/SENAI: ferramenta para auxiliar alunos e docentes, organizar a ordem e gerar chaveamentos automáticos, com avisos, fotos moderadas pelo administrador, placar ao vivo e caracterização dos JES 2026."
+              ]
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Os impactos do Estado e da política no cotidiano",
+                "Informação e participação social e política",
+                "Desigualdade social, meio ambiente e cultura",
+                "Juventude: desafios e expectativas"
+              ]
+            },
+            {
+              "pergunta": "Os impactos do Estado e da política no cotidiano",
+              "resposta": "O Estado e a política influenciam a vida dos cidadãos por meio de leis, serviços públicos e decisões governamentais. Seu funcionamento permite reconhecer direitos, deveres e a importância da participação política."
+            },
+            {
+              "pergunta": "Informação",
+              "resposta": "Os meios de comunicação e as redes sociais disseminam conhecimento, mas também podem divulgar notícias falsas; é essencial verificar fontes e desenvolver pensamento crítico."
+            },
+            {
+              "pergunta": "Desigualdade social, meio ambiente e cultura",
+              "resposta": "A desigualdade envolve distribuição de renda, oportunidades e acesso a serviços básicos. Preservação ambiental, respeito à diversidade cultural e justiça social contribuem para uma sociedade equilibrada."
+            },
+            {
+              "pergunta": "Juventude",
+              "resposta": "Os jovens enfrentam desafios relacionados à educação, trabalho, participação social e projetos de vida. O acesso à educação, cultura e oportunidades profissionais contribui para autonomia."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Mantive um bom desempenho na área, embora o bimestre esteja mais corrido devido às demandas de FACS, portfólios, avaliações e projetos do itinerário. Acredito que conseguirei manter o desempenho, considerando as pontuações já alcançadas."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "O estudo da desigualdade social ajuda a compreender como diferenças no acesso à educação, saúde e oportunidades afetam as pessoas. O respeito às diferenças, a empatia e a valorização da igualdade de oportunidades podem ser aplicados no cotidiano."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade do módulo 12, capítulo 3 — páginas 73 e 35 (conforme registro no PDF)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Ciências da Natureza",
+    "classe": "natureza",
+    "icone": "fa-solid fa-flask",
+    "professores": "Jeanynne, Marcos Alves e Marcos César",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "O DNA e a radioatividade",
+                "Genética em foco: hereditariedade e probabilidade",
+                "A vida em evolução",
+                "Saúde individual e coletiva"
+              ]
+            },
+            {
+              "pergunta": "DNA e radioatividade",
+              "resposta": "O DNA armazena informações genéticas e transmite características hereditárias. Radioatividade é a liberação de energia por núcleos instáveis; possui aplicações na medicina, energia e pesquisa, mas a exposição excessiva pode danificar células e DNA."
+            },
+            {
+              "pergunta": "Estrutura da matéria e ligações químicas",
+              "resposta": "A matéria é formada por átomos com prótons, nêutrons e elétrons. Ligações iônicas envolvem transferência de elétrons, covalentes envolvem compartilhamento e metálicas estão presentes nos metais."
+            },
+            {
+              "pergunta": "Hereditariedade e probabilidade",
+              "resposta": "A hereditariedade transmite características por genes presentes no DNA. A probabilidade ajuda a calcular chances de características aparecerem nos descendentes."
+            },
+            {
+              "pergunta": "Vida em evolução",
+              "resposta": "A evolução transforma populações ao longo das gerações. Seleção natural, mutações e variabilidade genética contribuem para a evolução e diversidade."
+            },
+            {
+              "pergunta": "Saúde individual e coletiva",
+              "resposta": "Saúde envolve bem-estar físico, mental e social. Inclui fatores individuais e condições coletivas, como saneamento, vacinação, prevenção e acesso aos serviços de saúde."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Compreendi os assuntos trabalhados e desenvolvi maior interesse pela biotecnologia. Realizei as atividades e me dediquei, mas reconheço que poderia ter alcançado resultados melhores nas avaliações."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A hereditariedade ajuda a compreender a transmissão de características entre pais e filhos. Os conteúdos de saúde mostram como hábitos saudáveis, vacinação e saneamento contribuem para prevenir doenças e melhorar a qualidade de vida."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Atividade no caderno sobre interações intermoleculares — 12/02/2026.",
+                "Síntese realizada em sala sobre meiose e mitose."
+              ]
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Natureza elétrica da matéria",
+                "Eletrostática",
+                "Eletricidade aplicada",
+                "Da geração ao consumo da energia elétrica"
+              ]
+            },
+            {
+              "pergunta": "Natureza elétrica da matéria",
+              "resposta": "Átomos possuem prótons positivos, elétrons negativos e nêutrons sem carga. Corpos podem ficar eletrizados ao ganhar ou perder elétrons; cargas iguais se repelem e opostas se atraem."
+            },
+            {
+              "pergunta": "Eletrostática",
+              "resposta": "Estudo das cargas em repouso. Processos de eletrização: atrito, contato e indução. A força elétrica depende das cargas e da distância entre elas."
+            },
+            {
+              "pergunta": "Eletricidade aplicada",
+              "resposta": "Corrente elétrica é o movimento ordenado de cargas. Tensão impulsiona as cargas e resistência dificulta sua passagem. A Lei de Ohm relaciona essas grandezas por U = R · i."
+            },
+            {
+              "pergunta": "Geração ao consumo de energia elétrica",
+              "resposta": "A energia é produzida em usinas, passa por transformadores e linhas de transmissão e chega às redes de distribuição e residências. O consumo consciente reduz desperdícios e impactos ambientais."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Realizei as atividades solicitadas, mas meu foco esteve mais voltado ao desenvolvimento do projeto da mostra. Tive dificuldades para absorver e compreender alguns conteúdos e reconheço que poderia ter me dedicado mais."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "Os conteúdos ajudam a compreender a eletrização, a corrente, a tensão e a resistência nos aparelhos eletrônicos. Conhecer a geração e a distribuição de energia reforça a importância de economizá-la e evitar desperdícios."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Amostra científica em equipe — BIOPREV, sobre reutilização de resíduos para fins de prevenção contra doenças.",
+                "Questões de Biologia sobre o sistema ABO."
+              ]
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Campo magnético e corrente elétrica",
+                "Energia para um mundo em constante transformação",
+                "Combustíveis fósseis: sistema produtivo",
+                "A vida gerando energia"
+              ]
+            },
+            {
+              "pergunta": "Campo magnético e corrente elétrica",
+              "resposta": "Campos magnéticos são regiões onde forças magnéticas atuam; podem ser produzidos por ímãs e correntes elétricas. A relação entre eletricidade e magnetismo permite o funcionamento de motores, geradores e transformadores."
+            },
+            {
+              "pergunta": "Energia",
+              "resposta": "Fontes renováveis incluem solar, eólica e hidrelétrica; fontes não renováveis incluem petróleo e carvão mineral. Fontes mais limpas ajudam a reduzir poluição e impactos ambientais."
+            },
+            {
+              "pergunta": "Combustíveis fósseis",
+              "resposta": "Petróleo, carvão mineral e gás natural formam-se pela transformação de matéria orgânica ao longo de milhões de anos. São usados em energia, transportes e indústrias, mas sua queima libera gases de efeito estufa."
+            },
+            {
+              "pergunta": "A vida gerando energia",
+              "resposta": "Na respiração celular, células utilizam nutrientes como glicose para produzir ATP. Na fotossíntese, organismos utilizam energia luminosa para produzir matéria orgânica."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "Apesar do cansaço acumulado e de outras demandas, realizei as atividades e alcancei boas notas nas avaliações. Considero que tive bom desempenho e reconheço a importância de manter a dedicação."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A relação entre eletricidade e magnetismo explica o funcionamento de motores e aparelhos. Conhecer fontes de energia e impactos dos combustíveis fósseis reforça a importância de economizar eletricidade e buscar alternativas sustentáveis."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Site dos Jogos Estudantis SESI/SENAI, com organização de ordem, chaveamentos automáticos, avisos, fotos moderadas pelo administrador e placar ao vivo.",
+                "Mapa mental sobre a geração ao consumo da energia elétrica."
+              ]
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Resumo teórico",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Biotecnologia",
+                "Mecânica quântica",
+                "Produção e descarte de materiais",
+                "Sustentabilidade e cidadania"
+              ]
+            },
+            {
+              "pergunta": "Biotecnologia",
+              "resposta": "Utiliza organismos vivos, células e material genético para desenvolver produtos e tecnologias, com aplicações em vacinas, medicamentos, alimentos, melhoramento genético, saúde, agricultura e preservação ambiental."
+            },
+            {
+              "pergunta": "Mecânica quântica",
+              "resposta": "Área da Física que estuda matéria e energia em escalas muito pequenas, como átomos e partículas subatômicas. Inclui níveis de energia dos elétrons e dualidade onda-partícula."
+            },
+            {
+              "pergunta": "Produção e descarte de materiais",
+              "resposta": "A produção utiliza recursos naturais e energia. O descarte inadequado pode poluir e prejudicar ecossistemas; redução, reutilização e reciclagem diminuem impactos."
+            },
+            {
+              "pergunta": "Sustentabilidade e cidadania",
+              "resposta": "Sustentabilidade atende às necessidades atuais sem comprometer recursos das futuras gerações. Cidadania envolve direitos, deveres e participação social; consumo consciente e preservação são atitudes importantes."
+            }
+          ]
+        },
+        {
+          "titulo": "Autoavaliação e reflexão prática",
+          "perguntas": [
+            {
+              "pergunta": "Autoavaliação",
+              "resposta": "O bimestre está entre os mais turbulentos devido às demandas de FACS, portfólios e itinerário de Informática. Estou me esforçando para manter os estudos em dia, revisar conteúdos, desenvolver projetos de Química em grupo e realizar atividades."
+            },
+            {
+              "pergunta": "Reflexão prática",
+              "resposta": "A sustentabilidade pode ser aplicada pela separação correta do lixo, reciclagem, redução do desperdício e consumo consciente. A biotecnologia mostra como o desenvolvimento científico pode contribuir para a saúde e a qualidade de vida."
+            }
+          ]
+        },
+        {
+          "titulo": "Projetos e trabalhos",
+          "perguntas": [
+            {
+              "pergunta": "",
+              "resposta": [
+                "Protótipo de eletroímã produzido em equipe, que gera campo magnético controlado por eletricidade e permite atrair ou soltar objetos de ferro ao ligar ou desligar a corrente.",
+                "Atividade de Física realizada no caderno — 09/10/2026."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

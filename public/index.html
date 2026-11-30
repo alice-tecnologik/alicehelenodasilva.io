@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio escolar de Alice — 3ª série, Técnico em Informática (SESI Alagoas).">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f4194%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23fff%27%3EA%3C/text%3E%3C/svg%3E">
+  <title>Alice · Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- ENDEREÇO DA API (back-end).
+       Deixe vazio ("") quando o site e a API estão no MESMO servidor (o normal).
+       Se o site ficar em outro lugar (ex.: GitHub Pages), coloque aqui o endereço
+       do servidor, sem barra no final. Ex.: content="https://meu-portfolio.onrender.com" -->
+  <meta name="api-base" content="">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO E NAVEGAÇÃO ===== -->
+  <header>
+    <a href="#topo" id="marca">Alice</a>
+    <button id="bg" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+    <nav id="nav" aria-label="Seções do portfólio">
+      <a href="#quem">Quem sou</a>
+      <a href="#materias">Matérias</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#reflexao">Reflexão</a>
+      <a href="#vida">Escola e vida</a>
+      <a href="#codigo">Códigos</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== APRESENTAÇÃO ===== -->
+    <section class="hero" id="topo" aria-labelledby="t-topo">
+      <div>
+        <small>Técnico em Informática · Ensino Médio</small>
+        <h1 id="t-topo">Alice Heleno</h1>
+        <p>  Sou Estudante do 3° ano do Ensino Médio no sesi senai integrado ao curso técnico em Informática. Este portfólio reúne o que estudei, o que construí e minhas reflexões críticas sobre esse ano letivo.</p>
+      </div>
+      <!-- Foto de perfil: assets/foto_pessoal.webp -->
+      <img class="retrato" src="assets/foto_pessoal.jpeg" alt="Foto de Alice" width="1000" height="750" fetchpriority="high">
+    </section>
+
+
+    <!-- ===== 01 · QUEM SOU EU (anual) ===== -->
+    <section class="sec" id="quem" aria-labelledby="t-quem">
+      <div class="rot"><span class="num">01</span>Anual</div>
+      <div>
+        <h2 id="t-quem">Quem sou eu</h2>
+        <dl class="id">
+          <div><dt>Nome</dt><dd>Alice Heleno Da Silva</dd></div>
+          <div><dt>Série</dt><dd>3ª série</dd></div>
+          <div><dt>Itinerário formativo</dt><dd>Técnico em Informática</dd></div>
+          <div><dt>Turma</dt><dd>D</dd></div>
+        </dl>
+        <div class="txt">
+          <p>Escolhi o técnico em Informática porque queria entender como sites, aplicativos e jogos são feitos por dentro.</p>
+          <p>Ainda Possuo admiração pela área porém vejo que não é oque eu quero seguir de carreira.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02–03 · MATÉRIAS (bimestral) =====
+         Cada card abre a janela (<dialog>) da matéria, definida no fim desta página. -->
+    <section class="sec" id="materias" aria-labelledby="t-materias">
+      <div class="rot"><span class="num">02–03</span>Bimestral</div>
+      <div>
+        <h2 id="t-materias">Matérias</h2>
+        <div class="grade">
+          <article class="mat dest" data-janela="mat-0">
+            <h3>Informática</h3>
+            <p>Lógica, web e computadores — a base do curso técnico.</p>
+            <ul>
+              <li>Lógica de programação</li>
+              <li>HTML e CSS</li>
+              <li>JavaScript</li>
+              <li>Hardware</li>
+            </ul>
+            <button class="ver" type="button">Ver bimestres →</button>
+          </article>
+          <article class="mat" data-janela="mat-1">
+            <h3>Matemática</h3>
+            <p>Funções, geometria e estatística.</p>
+            <button class="ver" type="button">Ver bimestres →</button>
+          </article>
+          <article class="mat" data-janela="mat-2">
+            <h3>Linguagens</h3>
+            <p>Português, Literatura, Inglês, Educação Física e Artes.</p>
+            <button class="ver" type="button">Ver bimestres →</button>
+          </article>
+          <article class="mat" data-janela="mat-3">
+            <h3>Ciências Humanas</h3>
+            <p>História, Geografia, Filosofia e Sociologia.</p>
+            <button class="ver" type="button">Ver bimestres →</button>
+          </article>
+          <article class="mat" data-janela="mat-4">
+            <h3>Ciências da Natureza</h3>
+            <p>Biologia, Física e Química.</p>
+            <button class="ver" type="button">Ver bimestres →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 · PROJETOS E TRABALHOS (bimestral) =====
+         Fotos: coloque os arquivos em assets/ e indique o caminho em data/projetos.json. -->
+    <section class="sec" id="projetos" aria-labelledby="t-projetos">
+      <div class="rot"><span class="num">04</span>Bimestral</div>
+      <div>
+        <h2 id="t-projetos">Projetos e trabalhos</h2>
+        <!-- Criados pelo script.js com os dados da API (GET /api/projetos).
+             Para editar o conteúdo, altere o arquivo data/projetos.json -->
+        <div id="lista-projetos"><p class="vazio-txt">Carregando projetos…</p></div>
+      </div>
+    </section>
+
+    <!-- ===== TRAJETÓRIA (linha do tempo) ===== -->
+    <section class="sec" id="trajetoria" aria-labelledby="t-trajetoria">
+      <div class="rot">Linha do tempo</div>
+      <div>
+        <h2 id="t-trajetoria">Trajetória</h2>
+        <ol class="tl">
+          <li><strong>1º bimestre</strong>Primeiros contatos com lógica e com a montagem de computadores.</li>
+          <li><strong>2º bimestre</strong>HTML e CSS: as primeiras páginas e o site do portfólio.</li>
+          <li><strong>3º bimestre</strong>JavaScript e o quiz interativo.</li>
+          <li><strong>4º bimestre</strong>Em andamento.</li>
+        </ol>
+      </div>
+    </section>
+
+<section class="sec" id="videos" aria-labelledby="t-videos">
+  <p> <h2>LINK VÍDEO PROJETO INTEGRADOR, ACESSE:</h2> 
+    <a href="https://youtu.be/Hrn7ym6_hi0?si=i87SLDf3FOyk-iaa">Link do vídeo</a>
+  </p>
+</section>
+
+
+
+    <!-- ===== 05 · REFLEXÃO CRÍTICA (anual) ===== -->
+    <section class="sec" id="reflexao" aria-labelledby="t-reflexao">
+      <div class="rot"><span class="num">05</span>Anual</div>
+      <div>
+        <h2 id="t-reflexao">Reflexão crítica</h2>
+        <div class="par" data-reflexao="0"><p class="vazio-txt">Carregando…</p></div>
+      </div>
+    </section>
+
+    <!-- ===== 06 · CONEXÕES INTERDISCIPLINARES (anual) ===== -->
+    <section class="sec" id="conexoes" aria-labelledby="t-conexoes">
+      <div class="rot"><span class="num">06</span>Anual</div>
+      <div>
+        <h2 id="t-conexoes">Conexões interdisciplinares</h2>
+        <div class="txt" data-reflexao="1"><p class="vazio-txt">Carregando…</p></div>
+      </div>
+    </section>
+
+    <!-- ===== 07 · DA ESCOLA PARA A VIDA (anual) ===== -->
+    <section class="sec" id="vida" aria-labelledby="t-vida">
+      <div class="rot"><span class="num">07</span>Anual</div>
+      <div>
+        <h2 id="t-vida">Da escola para a vida</h2>
+        <div class="par" data-reflexao="2"><p class="vazio-txt">Carregando…</p></div>
+      </div>
+    </section>
+
+    <!-- ===== CÓDIGO (extra) ===== -->
+    <section class="sec" id="codigo" aria-labelledby="t-codigo">
+      <div class="rot">Extra</div>
+      <div>
+        <h2 id="t-codigo">Código</h2>
+        <pre><code>//atividade codificação de back-end (programa fábrica de estrelas)
+function criarEstrelas() {
+  const linhas = parseInt(document.getElementById("linhas").value);
+  const resultado = document.getElementById("resultado");
+
+  if (isNaN(linhas) || linhas <= 0) {
+    resultado.innerText = "Digite um número de linhas válido.";
+    return;
+  }
+
+  let saida = "";
+
+  for (let i = 1; i <= linhas; i++) {
+    saida += "*".repeat(i) + "\n";
+  }
+
+  resultado.innerText = saida;
+}</code></pre>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="rodape">Alice · Técnico em Informática · Ensino Médio · SESI Alagoas</footer>
+
+  <!-- ===== JANELAS DAS MATÉRIAS =====
+       Uma <dialog> por matéria, com um painel para cada bimestre.
+       São criadas pelo script.js a partir da API (GET /api/materias).
+       Para editar o conteúdo, altere o arquivo data/materias.json -->
+  <div id="modais"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

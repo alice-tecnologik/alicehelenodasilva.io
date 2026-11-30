@@ -1,0 +1,53 @@
+[
+  {
+    "titulo": "Reflexão crítica",
+    "itens": [
+      {
+        "rotulo": "O que aprendi",
+        "texto": "Ao longo do ano, percebi que posso melhorar meu desempenho com esforço e dedicação e que compreender os conceitos básicos faz diferença no aprendizado. O apoio de amigos nas atividades coletivas e nos grupos de estudo contribuiu para minha compreensão dos conteúdos."
+      },
+      {
+        "rotulo": "Onde aplico",
+        "texto": "Os conteúdos estudados podem ser aplicados no cotidiano, como a probabilidade, a lógica de programação, a sustentabilidade, a geração de energia, os processos biológicos, o respeito às diferenças, o exercício da cidadania e o conhecimento dos direitos e deveres."
+      },
+      {
+        "rotulo": "O que preciso melhorar",
+        "texto": "Reconheço que preciso melhorar minha organização e combater a procrastinação, além de desenvolver minha autoconfiança diante das matérias em que tenho mais dificuldades."
+      },
+      {
+        "rotulo": "Momentos difíceis",
+        "texto": "Tive dificuldade em informática, e conseguir estudar tanto para o Sesi quanto para o Senai, tendo em vista que é nescessário passar de ano nos 2 locais, sem contar que pratico inglês fora da escola."
+      }
+    ]
+  },
+  {
+    "titulo": "Conexões interdisciplinares",
+    "itens": [
+      {
+        "rotulo": "",
+        "texto": "Os conteúdos de Biotecnologia relacionam-se à Biologia e à Química; a Mecânica Quântica, à Física, Matemática e Informática; produção e descarte de materiais, à Química, Geografia e Educação Ambiental; sustentabilidade e cidadania, à Sociologia, Filosofia e Geografia. Em Linguagens, teatro, tradições populares, cinema e festivais relacionam-se à História, Sociologia, Filosofia, Biologia, Geografia, Matemática, Arte e Comunicação. Em Ciências Humanas, Estado, política e democracia conectam-se à História, Sociologia e Filosofia; desigualdade, meio ambiente e sustentabilidade, à Geografia e Ciências da Natureza; juventude e trabalho, à Economia, Sociologia e Matemática; tecnologia e informação, à Informática e Língua Portuguesa."
+      }
+    ]
+  },
+  {
+    "titulo": "Da escola para a vida",
+    "itens": [
+      {
+        "rotulo": "Como a escola mudou meu jeito de pensar",
+        "texto": "Os estudos ampliaram minha compreensão sobre arte, cultura, autoconhecimento, respeito às diferenças, cidadania e preservação ambiental."
+      },
+      {
+        "rotulo": "Habilidades para o futuro",
+        "texto": "Responsabilidade com prazos e horários, respeito às diferenças, trabalho em equipe, organização, comunicação e busca de soluções."
+      },
+      {
+        "rotulo": "Desafios que me prepararam",
+        "texto": "As experiências e os desafios enfrentados ajudaram a reconhecer dificuldades em determinadas matérias e compreender a importância do esforço e da dedicação."
+      },
+      {
+        "rotulo": "Convivência",
+        "texto": "O convívio com colegas e professores contribuiu para melhorar minha comunicação e capacidade de trabalhar em grupo."
+      }
+    ]
+  }
+]

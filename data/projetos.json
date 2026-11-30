@@ -1,0 +1,70 @@
+[
+  {
+    "nome": "Apresentação sobre comidas típicas africanas",
+    "classe": "cultura",
+    "icone": "fa-solid fa-people-group",
+    "descricao": "Apresentação realizada em grupo sobre comidas típicas africanas.",
+    "pergunta": "Matemática · 1º bimestre",
+    "atuacao": "Apresentei sobre o vatapá",
+    "evidencias": [
+      {
+        "imagem": "assets/matematica.jpeg",
+        "legenda": "Imagem slide projeto matemática"
+      }
+    ]
+  },
+  {
+    "nome": "Amostra tecnológica BIOPREV",
+    "classe": "tecnologia",
+    "icone": "fa-solid fa-microchip",
+    "descricao": "Projeto em grupo sobre reutilização de resíduos para fins de prevenção contra doenças. O PDF também registra a apresentação em grupo com o tema IA sustentável.",
+    "pergunta": "Matemática e Ciências da Natureza · 2º bimestre",
+    "atuacao": "Realizei o figma do protóripo e apresentei",
+    "evidencias": [
+      {
+        "imagem": "assets/amostra.png",
+        "legenda": "[PENDENTE]"
+      }
+    ]
+  },
+  {
+    "nome": "FACS",
+    "classe": "festival",
+    "icone": "fa-solid fa-palette",
+    "descricao": "Festival Sesi Arte e Cultura aonde apresentamos um curta metragem de 'Capitães de Areia'.",
+    "atuacao": "Atuei como figurante ajudante Yara de Don'Aninha",
+    "evidencias": [
+      {
+        "imagem": "assets/facs.jpeg",
+        "legenda": "Foto minha nas atuações."
+      }
+    ]
+  },
+  {
+    "nome": "Site Jogos Estudantis SESI/SENAI",
+    "classe": "jogos",
+    "icone": "fa-solid fa-gamepad",
+    "descricao": "Site desenvolvido para auxiliar alunos e docentes nos Jogos Estudantis SESI/SENAI. Busca facilitar a organização da ordem e gerar chaveamentos automáticos. Também possui espaço para avisos, publicações de fotos com moderação do administrador, placar ao vivo e caracterização dos JES 2026.",
+    "pergunta": "Projeto Informática / Senai",
+    "atuacao": "Ajudei na preparação do front end do projeto e desenvolvi o figma.",
+    "evidencias": [
+      {
+        "imagem": "assets/sitesenai.jpeg",
+        "legenda": "Foto home site"
+      }
+    ]
+  },
+  {
+    "nome": "Protótipo de eletroímã",
+    "classe": "ciencias",
+    "icone": "fa-solid fa-magnet",
+    "descricao": "Protótipo produzido em equipe. Gera um campo magnético controlado por eletricidade, permitindo atrair ou soltar objetos de ferro ao ligar ou desligar a corrente.",
+    "pergunta": "Ciências da Natureza · 4º bimestre",
+    "atuacao": "Realizei o protótipo e apresentei em sala.",
+    "evidencias": [
+      {
+        "imagem": null
+      }
+    ]
+  }
+]
